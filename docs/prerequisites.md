@@ -1,0 +1,3 @@
+- Python 3.12+
+- Docker (see: https://docs.docker.com/engine/install/)
+- uv (see: https://docs.astral.sh/uv/getting-started/installation/)
